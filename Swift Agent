@@ -1,74 +1,83 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <meta charset='utf-8'>
-  <meta name='viewport' content='width=device-width'>
-  <title>Privacy Policy</title>
-  <style> 
-    body { 
-      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; 
-      padding: 1.5em; 
-      line-height: 1.6;
-      max-width: 800px;
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Swift Agent</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, sans-serif;
+      line-height: 1.65;
+      color: #1f2937;
+      background-color: #f9fafb;
+      margin: 0;
+      padding: 24px 16px;
+    }
+    main {
+      max-width: 760px;
       margin: 0 auto;
-    } 
+      background: #ffffff;
+      padding: 32px;
+      border-radius: 12px;
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    }
+    h1 {
+      font-size: 1.75rem;
+      margin-top: 0;
+      margin-bottom: 6px;
+      color: #111827;
+    }
+    .updated {
+      font-size: 0.9rem;
+      color: #6b7280;
+      margin-bottom: 24px;
+    }
+    h2 {
+      font-size: 1.1rem;
+      margin-top: 22px;
+      margin-bottom: 8px;
+      color: #111827;
+    }
+    p {
+      margin: 0 0 14px;
+    }
+    .highlight {
+      margin-top: 24px;
+      padding: 14px 16px;
+      background-color: #f3f4f6;
+      border-left: 4px solid #2563eb;
+      border-radius: 6px;
+      font-weight: 600;
+    }
   </style>
 </head>
 <body>
+  <main>
+    <h1>Privacy Policy — Swift Agent</h1>
+    <p class="updated">Last updated: December 9, 2026</p>
 
-<h1>Privacy Policy</h1>
+    <p>Your privacy is our utmost priority. Swift Agent values your privacy and strives to collect only what is necessary:</p>
 
-<p>This privacy policy applies to the SwiftAgent app (hereby referred to as "Application") for mobile devices that was created by Gbekonzy (hereby referred to as "Service Provider") as a Freemium service. This service is intended for use "AS IS".</p>
+    <h2>1. Local Data</h2>
+    <p>Your transaction logs, settings, and shortcut scripts are stored locally on your device within encrypted databases.</p>
 
-<h2>Information We Collect</h2>
-<p>The Application collects the following information when you download, sign in, and use it:</p>
+    <h2>2. Account &amp; Authentication</h2>
+    <p>We use Firebase Authentication to securely link your email address to your account so you can access and restore your account preferences.</p>
 
-<ul>
-  <li><strong>Email Address</strong>: Collected securely via Google Sign-In to manage your account and link your subscription or trial to your identity.</li>
-  <li><strong>Device Identifiers</strong>: Android ID and a hashed version of your Firebase Installation ID and hardware fingerprint. This is used strictly for fraud prevention and to manage our one-time free trial system across devices.</li>
-  <li><strong>Payment Information</strong>: Transaction references, plan selections, and payment amounts when you upgrade to a premium plan.</li>
-</ul>
+    <h2>3. Payments &amp; Voluntary Support</h2>
+    <p>Swift Agent is free to use. Any optional developer donations are securely processed by Paystack under their privacy policy. We do not collect or store your card or mobile money payment credentials.</p>
 
-<p><strong>Data stored locally (Not transmitted to our servers):</strong></p>
-<ul>
-  <li>Transaction Logs & Custom Shortcuts: Your generated USSD shortcuts, phone numbers entered for transactions, and USSD responses are saved entirely on your local device storage.</li>
-</ul>
+    <h2>4. Fraud Reporting</h2>
+    <p>If you choose to use the "Report Fraud" feature, the information you provide (fraudulent number, description, optional screenshot, and your linked email) is transmitted securely through our Firebase backend directly to the telecom fraud team.</p>
 
-<p>The Application does not gather precise location information, nor does it track the specific pages you visit or the time spent on the app.</p>
-<p>The Application does not use Artificial Intelligence (AI) technologies to process your data or provide features.</p>
+    <h2>5. Contacts Access (Optional)</h2>
+    <p>If you enable the contact search toggle on the home screen, Swift Agent requests permission to read your device contacts solely to let you search and auto-fill recipient phone numbers by name. Your contacts are queried locally on your device and are never uploaded, stored on external servers, or shared with third parties.</p>
 
-<h2>Use of Accessibility Service</h2>
-<p>The app uses Android's AccessibilityService API to provide its core functionality.</p>
-<ul>
-  <li><strong>Why it's used:</strong> To automate multi-step USSD codes and read the text content of USSD dialog pop-ups (such as network transaction confirmations).</li>
-  <li><strong>Data accessed:</strong> Only the text presented in USSD system dialogs.</li>
-  <li><strong>Privacy of data:</strong> All data read by the Accessibility Service is saved locally on your device and is never transmitted, shared, or uploaded to our servers.</li>
-</ul>
+    <h2>6. Developer Transparency &amp; Consumer Rights (Google Play Compliance)</h2>
+    <p>Swift Agent is offered directly by its developer. In accordance with Google Play's trader and consumer transparency requirements, any applicable developer contact details and terms are provided on our Google Play store listing and within the app. You may clear local app data at any time using "Wipe Data" in the menu, or contact us through our support channel in Settings or our Google Play listing contact details to request deletion of your account data.</p>
 
-<h2>Third-Party Services</h2>
-<p>We use the following third-party services:</p>
-<ul>
-  <li>Google Play Services</li>
-  <li>Firebase Authentication & Cloud Firestore</li>
-  <li>Paystack (Payment Processor)</li>
-</ul>
-
-<h2>Data Sharing</h2>
-<p>We only share necessary data with trusted third parties (such as Paystack for processing payments) or as required by law. We do not sell your personal data.</p>
-
-<h2>Children's Privacy</h2>
-<p>This Application is not intended for children under the age of 13. We do not knowingly collect personally identifiable information from children under 13.</p>
-
-<h2>Data Retention & Deletion</h2>
-<p>We retain your data (such as email and device identifiers) for as long as you use the Application. You can request deletion of your account and data at any time by contacting us at kentbanks96@gmail.com.</p>
-
-<h2>Changes to This Policy</h2>
-<p>This Privacy Policy may be updated from time to time. The updated version will be posted here with a new effective date.</p>
-
-<p><strong>Effective Date:</strong> 24 May 2026</p>
-
-<h2>Contact Us</h2>
-<p>If you have any questions about this Privacy Policy, please contact us at: <strong>kentbanks96@gmail.com</strong></p>
-
+    <p class="highlight">We do NOT sell your personal data to third parties.</p>
+  </main>
 </body>
 </html>
+```
